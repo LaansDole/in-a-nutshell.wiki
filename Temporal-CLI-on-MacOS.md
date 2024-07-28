@@ -1,6 +1,7 @@
-# Set up a local Temporal Service for development with Temporal CLI
+## Set up a local Temporal Service for development with Temporal CLI
 
-Follow these steps to install Temporal from a `.tar` file and add it to your PATH on macOS:
+* Follow these steps to install Temporal from a `.tar` file and add it to your PATH on macOS:
+* ***Note:*** Although this documentation is about Temporal CLI, you can follow the first 5 steps for any `.tar` or `.tar.gz` file
 
 1. **Download the Temporal `.tar` file**:
    Ensure you have downloaded the Temporal `.tar` file to your desired location, for example, `~/Downloads`.
